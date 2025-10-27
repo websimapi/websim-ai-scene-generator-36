@@ -58,7 +58,7 @@ function animatePlaceholder() {
     }
 
     scenePrompt.placeholder = targetText;
-    scenePrompt.scrollLeft = scenePrompt.scrollWidth;
+    scenePrompt.scrollLeft = scenePrompt.scrollWidth - scenePrompt.clientWidth;
 
     if (!isDeleting && charIndex === currentPrompt.length + 1) {
         if (isFastForwardingScene) {
@@ -142,7 +142,7 @@ function animateAssetPlaceholder() {
     }
 
     assetPrompt.placeholder = targetText;
-    assetPrompt.scrollLeft = assetPrompt.scrollWidth;
+    assetPrompt.scrollLeft = assetPrompt.scrollWidth - assetPrompt.clientWidth;
 
     if (!isAssetDeleting && assetCharIndex === currentPrompt.length + 1) {
         if (isFastForwardingAsset) {

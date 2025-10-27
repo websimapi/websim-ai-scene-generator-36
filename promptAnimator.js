@@ -93,6 +93,7 @@ function animatePlaceholder() {
 export function startScenePlaceholderAnimation() {
     if (isSceneAnimationRunning || scenePrompt.value.length > 0) return;
     isSceneAnimationRunning = true;
+    scenePrompt.style.direction = 'rtl';
     animatePlaceholder();
 }
 
@@ -100,6 +101,7 @@ export function stopScenePlaceholderAnimation() {
     if (!isSceneAnimationRunning) return;
     isSceneAnimationRunning = false;
     clearTimeout(sceneAnimationTimeoutId);
+    scenePrompt.style.direction = 'ltr';
     if (!isFastForwardingScene) {
         scenePrompt.placeholder = "A vibrant, magical forest...";
     }
@@ -175,6 +177,7 @@ function animateAssetPlaceholder() {
 export function startAssetPlaceholderAnimation() {
     if (isAssetAnimationRunning) return;
     isAssetAnimationRunning = true;
+    assetPrompt.style.direction = 'rtl';
     animateAssetPlaceholder();
 }
 
@@ -182,6 +185,7 @@ export function stopAssetPlaceholderAnimation() {
     if (!isAssetAnimationRunning) return;
     isAssetAnimationRunning = false;
     clearTimeout(assetAnimationTimeoutId);
+    assetPrompt.style.direction = 'ltr';
     if (!isFastForwardingAsset) {
         assetPrompt.placeholder = "Type here to generate asset";
     }

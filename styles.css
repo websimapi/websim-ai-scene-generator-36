@@ -252,6 +252,10 @@ input::placeholder, textarea::placeholder {
     color: #888; /* A nice medium grey for placeholders */
 }
 
+.placeholder-style {
+    color: #888;
+}
+
 @keyframes text-colorize {
     from { color: #888; } /* Placeholder color */
     to { color: var(--text-color); } /* Final input text color */

@@ -76,14 +76,12 @@ h2, h3 {
     position: relative; /* For positioning the button inside */
 }
 
-#scene-prompt-container textarea {
+#scene-prompt-container input {
     flex-grow: 1;
     height: 40px; /* Match button height */
-    resize: none; /* Disable resizing */
     padding: 8px;
     padding-right: 45px; /* Space for the button */
     box-sizing: border-box;
-    line-height: 1.5; /* Center text vertically */
 }
 
 #scene-prompt-container button {
